@@ -19,6 +19,8 @@
     if (esWindows && p === 'windows' || esMac && p === 'mac_arm64') { t.classList.add('descarga--sugerida'); }
   });
 
+  var raiz = document.documentElement;
+  raiz.classList.add('cargando-datos');
   fetch('version.json', { cache: 'no-cache', credentials: 'omit' }).then(function (r) {
     if (!r.ok) { throw new Error('sin manifiesto'); }
     return r.json();
@@ -59,6 +61,6 @@
     }
   }).catch(function () {
     var huellas = document.getElementById('huellas');
-    if (huellas) { huellas.innerHTML = ''; var l = document.createElement('li'); l.className = 'rv-muted'; l.textContent = 'Las huellas se publican junto a cada versión.'; huellas.appendChild(l); }
-  });
+    if (huellas) { huellas.textContent = ''; var l = document.createElement('li'); l.className = 'rv-muted'; l.textContent = 'Las huellas se publican junto a cada versión.'; huellas.appendChild(l); }
+  }).then(function () { raiz.classList.remove('cargando-datos'); });
 })();

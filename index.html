@@ -9,6 +9,7 @@
   <meta property="og:title" content="Mi Semana · Tu semana bajo control, gratis y en tu computador">
   <meta property="og:description" content="Planifica, avanza con foco y revisa. Sin cuentas, sin nube. Para Mac y Windows.">
   <meta property="og:type" content="website">
+  <script>document.documentElement.className += " js";</script>
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preload" href="fuentes/sora-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/ranvi-lab.css">
@@ -33,12 +34,29 @@
         <a href="#preguntas">Preguntas</a>
       </nav>
       <a class="rv-btn rv-btn--secondary" href="#descargar">Descargar</a>
+      <details class="menu-movil">
+        <summary>Menú</summary>
+        <nav aria-label="Secciones (móvil)">
+          <a href="#beneficios">Beneficios</a>
+          <a href="#privacidad">Privacidad</a>
+          <a href="#empezar">Cómo empezar</a>
+          <a href="#preguntas">Preguntas</a>
+        </nav>
+      </details>
     </div>
   </header>
 
   <main id="contenido">
     <!-- Presentación -->
     <section class="heroe" id="inicio">
+      <div class="rv-container esq-heroe" aria-hidden="true">
+        <div class="esq-heroe__texto">
+          <i class="esq esq--kicker"></i><i class="esq esq--titulo"></i><i class="esq esq--titulo esq--corto"></i>
+          <i class="esq esq--linea"></i><i class="esq esq--linea"></i><i class="esq esq--linea esq--corto"></i>
+          <i class="esq esq--boton"></i>
+        </div>
+        <i class="esq esq--imagen"></i>
+      </div>
       <div class="rv-container heroe__interior">
         <div class="heroe__texto">
           <p class="rv-overline">Gratis · Sin cuentas · Para Mac y Windows</p>
@@ -51,7 +69,7 @@
           <p class="rv-caption" id="datos-version">Versión <span data-version>1.1.2026</span> · macOS 12 o superior · Windows 10 y 11 (64 bits)</p>
         </div>
         <figure class="heroe__imagen">
-          <img src="img/app-panel.png" width="1360" height="660" alt="Pantalla de Inicio de Mi Semana: el foco de hoy, lo que conviene atender y los retos de la semana.">
+          <div class="marco"><img src="img/app-panel.png" width="1360" height="660" alt="Pantalla de Inicio de Mi Semana: el foco de hoy, lo que conviene atender y los retos de la semana."></div>
           <figcaption class="rv-caption">Pantalla de Inicio, con datos de ejemplo.</figcaption>
         </figure>
       </div>
@@ -60,9 +78,9 @@
     <!-- Confianza -->
     <section class="confianza" aria-label="Por qué Mi Semana">
       <div class="rv-container confianza__interior">
-        <div><span class="rv-figure">$0</span><p class="rv-small">Gratis, sin planes de pago ni anuncios.</p></div>
-        <div><span class="rv-figure">0</span><p class="rv-small">Cuentas, contraseñas ni correos que registrar.</p></div>
-        <div><span class="rv-figure">100 %</span><p class="rv-small">De tus datos guardados en tu propio equipo.</p></div>
+        <div><span class="rv-figure" data-cifra data-desde="49" data-hasta="0" data-prefijo="$" data-sufijo=""><span class="rv-visually-hidden">$0</span><span aria-hidden="true" data-valor>$0</span></span><p class="rv-small">Gratis, sin planes de pago ni anuncios.</p></div>
+        <div><span class="rv-figure" data-cifra data-desde="12" data-hasta="0" data-prefijo="" data-sufijo=""><span class="rv-visually-hidden">0</span><span aria-hidden="true" data-valor>0</span></span><p class="rv-small">Cuentas, contraseñas ni correos que registrar.</p></div>
+        <div><span class="rv-figure" data-cifra data-desde="0" data-hasta="100" data-prefijo="" data-sufijo=" %"><span class="rv-visually-hidden">100 %</span><span aria-hidden="true" data-valor>100 %</span></span><p class="rv-small">De tus datos guardados en tu propio equipo.</p></div>
       </div>
     </section>
 
@@ -111,14 +129,14 @@
             <h3>Entiende tu equilibrio sin hacer cuentas</h3>
             <p>Cada semana puntúas de 1 a 10 cómo percibes tu salud, tu trabajo, tus relaciones y más. La rueda te muestra dónde estás fuerte y dónde conviene poner atención. Es tu percepción, no un diagnóstico, y es privada.</p>
           </div>
-          <figure><img src="img/app-rueda.png" width="1360" height="900" loading="lazy" alt="Rueda de la Vida de Mi Semana: puntajes por área y gráfico de equilibrio."><figcaption class="rv-caption">Rueda de la Vida, con datos de ejemplo.</figcaption></figure>
+          <figure><div class="marco"><img src="img/app-rueda.png" width="1360" height="900" loading="lazy" alt="Rueda de la Vida de Mi Semana: puntajes por área y gráfico de equilibrio."></div><figcaption class="rv-caption">Rueda de la Vida, con datos de ejemplo.</figcaption></figure>
         </div>
         <div class="vista vista--invertida">
           <div class="vista__texto">
             <h3>Captura primero, ordena después</h3>
             <p>Una idea, un pendiente, un recordatorio: anótalo en segundos y clasifícalo por frente (personal, trabajo o emprendimiento). Cuando estés listo, conviértelo en tarea o compromiso y que aparezca en tu agenda.</p>
           </div>
-          <figure><img src="img/app-notas.png" width="1360" height="820" loading="lazy" alt="Sección Notas de Mi Semana: lista de notas por carpeta y botones para convertirlas en tarea o compromiso."><figcaption class="rv-caption">Notas, con datos de ejemplo.</figcaption></figure>
+          <figure><div class="marco"><img src="img/app-notas.png" width="1360" height="820" loading="lazy" alt="Sección Notas de Mi Semana: lista de notas por carpeta y botones para convertirlas en tarea o compromiso."></div><figcaption class="rv-caption">Notas, con datos de ejemplo.</figcaption></figure>
         </div>
       </div>
     </section>
@@ -271,5 +289,6 @@
   </footer>
 
   <script src="js/landing.js" defer></script>
+  <script src="js/efectos.js" defer></script>
 </body>
 </html>
