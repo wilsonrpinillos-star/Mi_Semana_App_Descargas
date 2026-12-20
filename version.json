@@ -3,7 +3,7 @@
   "fecha": "2026-12-20",
   "pagina": "https://wilsonrpinillos-star.github.io/Mi_Semana_App_Descargas/",
   "notas": [
-    "Correo de soporte por instalación: si defines SUPPORTEMAIL en el archivo configuracion.env de la carpeta de datos, la Ayuda muestra el botón para escribir."
+    "Correo de soporte por instalación: si defines SUPPORT_EMAIL en el archivo configuracion.env de la carpeta de datos, la Ayuda muestra el botón para escribir."
   ],
   "descargas": {
     "mac_arm64": {
