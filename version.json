@@ -1,0 +1,31 @@
+{
+  "version": "1.0.2026",
+  "fecha": "2026-12-20",
+  "pagina": "https://wilsonrpinillos-star.github.io/Mi_Semana_App_Descargas/",
+  "notas": [
+    "Menú lateral que se contrae a un riel de íconos (botón o tecla [) y píldora que se desliza al cambiar de sección.",
+    "Pantallas con entrada animada y esqueletos con la forma de cada sección mientras cargan.",
+    "Retos semanales personales y profesionales, con recordatorio y registro en el ritual diario.",
+    "Notas que se convierten en tareas o compromisos; Agenda limitada a tu franja horaria.",
+    "Copia de tus datos en un archivo, para guardarlos o pasarlos de un computador a otro.",
+    "Aviso opcional de versión nueva: solo se consulta si tú lo permites.",
+    "Instaladores para macOS (Apple Silicon e Intel) y Windows 10/11 de 64 bits."
+  ],
+  "descargas": {
+    "mac_arm64": {
+      "url": "https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/releases/download/v1.0.2026/Mi-Semana-1.0.2026-mac-arm64.dmg",
+      "bytes": 51038046,
+      "sha256": "556120980dbdc458c5cd1a68b088fddb829f8f88b13fd3cee85c6b6cfccd2e61"
+    },
+    "mac_intel": {
+      "url": "https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/releases/download/v1.0.2026/Mi-Semana-1.0.2026-mac-intel.dmg",
+      "bytes": 53336053,
+      "sha256": "4ea0c27eec94a56b275c0e7fd894fcf04676775613b6d2d9efcd3351318f603d"
+    },
+    "windows": {
+      "url": "https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/releases/download/v1.0.2026/Mi-Semana-1.0.2026-windows-x64.exe",
+      "bytes": 42510686,
+      "sha256": "d450620b87eb2a1f85e38b97680ec191b1980872f6ddebc0e074e79d99a25599"
+    }
+  }
+}
