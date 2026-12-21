@@ -32,8 +32,8 @@
   // 3. Aparición de cada bloque al llegar a él, y cifras que cuentan
   var hayObservador = 'IntersectionObserver' in window;
   var bloques = [].slice.call(document.querySelectorAll([
-    '.seccion .rv-container > :not(.tarjetas):not(.vista):not(.pasos):not(.descargas):not(.faq):not(.guias)',
-    '.tarjeta', '.vista__texto', '.vista figure', '.pasos li', '.descarga', '.faq details', '.guias details',
+    '.seccion .rv-container > :not(.funciones):not(.pasos):not(.descargas):not(.faq):not(.guias)',
+    '.funciones > *', '.pasos li', '.descarga', '.faq details', '.guias details',
     '.confianza__interior > div', '.lista-ok li', '.cierre__interior > *'
   ].join(',')));
   var cifras = [].slice.call(document.querySelectorAll('[data-cifra]'));
@@ -52,7 +52,7 @@
     requestAnimationFrame(paso);
   }
 
-  if (!hayObservador || sinMovimiento) { return iniciarMenu(); }
+  if (!hayObservador || sinMovimiento) { iniciarRadar(); return iniciarMenu(); }
 
   cifras.forEach(function (c) { c.querySelector('[data-valor]').textContent = formato(c, Number(c.getAttribute('data-desde'))); });
   bloques.forEach(function (e) {
@@ -72,8 +72,53 @@
   cifras.forEach(function (c) { ver.observe(c); });
 
   iniciarMenu();
+  iniciarRadar();
 
-  // 4. Menú móvil: se cierra al elegir una sección
+  // 4. Radar de funciones: pasa solo de una a otra, y se puede tocar o recorrer con el teclado
+  function iniciarRadar() {
+    var radar = document.querySelector('.radar');
+    if (!radar) { return; }
+    var nodos = [].slice.call(radar.querySelectorAll('.nodo'));
+    var paneles = [].slice.call(document.querySelectorAll('.funcion'));
+    var cuna = radar.querySelector('.cuna');
+    var zona = document.querySelector('.funciones');
+    var actual = 0, giro = 0, reloj = null, quieto = false, visible = false;
+
+    function activar(i) {
+      var d = (i - actual + 8) % 8;
+      if (d > 4) { d -= 8; }
+      giro += d * 45; actual = i;
+      cuna.style.transform = 'rotate(' + giro + 'deg)';
+      nodos.forEach(function (n, k) { n.classList.toggle('nodo--activo', k === i); n.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
+      paneles.forEach(function (p, k) { p.classList.toggle('activa', k === i); p.setAttribute('aria-hidden', k === i ? 'false' : 'true'); });
+    }
+    function parar() { if (reloj) { clearInterval(reloj); reloj = null; } }
+    function arrancar() {
+      parar();
+      if (sinMovimiento) { return; }
+      reloj = setInterval(function () { if (!quieto && visible && !document.hidden) { activar((actual + 1) % 8); } }, 5500);
+    }
+
+    nodos.forEach(function (n, k) {
+      n.addEventListener('click', function () { activar(k); arrancar(); });
+      n.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activar(k); arrancar(); }
+        else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); nodos[(k + 1) % 8].focus(); activar((k + 1) % 8); arrancar(); }
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); nodos[(k + 7) % 8].focus(); activar((k + 7) % 8); arrancar(); }
+      });
+    });
+    // Pausa mientras se lee o se interactúa con la sección
+    zona.addEventListener('pointerenter', function () { quieto = true; });
+    zona.addEventListener('pointerleave', function () { quieto = false; });
+    zona.addEventListener('focusin', function () { quieto = true; });
+    zona.addEventListener('focusout', function () { quieto = false; });
+    if (hayObservador) {
+      new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }, { threshold: 0.35 }).observe(zona);
+    } else { visible = true; }
+    arrancar();
+  }
+
+  // 5. Menú móvil: se cierra al elegir una sección
   function iniciarMenu() {
     var menu = document.querySelector('.menu-movil');
     if (!menu) { return; }
