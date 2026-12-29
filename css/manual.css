@@ -1,0 +1,68 @@
+/* Manual de Mi Semana · Ranvi Lab. La misma página se lee en línea y se imprime en A4 (de ahí sale el PDF). */
+@font-face { font-family: "Sora"; font-weight: 600; font-display: swap; src: url("../fuentes/sora-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("../fuentes/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("../fuentes/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("../fuentes/inter-latin-600-normal.woff2") format("woff2"); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--rv-bg); color: var(--rv-text); font-family: var(--rv-font-text); }
+img { display: block; max-width: 100%; height: auto; }
+figure { margin: 0; }
+strong { font-weight: 600; }
+code, kbd { font-family: var(--rv-font-text); font-weight: 500; font-size: 0.875em; background: var(--rv-surface-strong); border-radius: 6px; padding: 2px 6px; overflow-wrap: anywhere; }
+h1, h2, h3, p, ul, ol, dl { margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+[data-theme="dark"] { color: var(--rv-text); }
+[data-theme="dark"] h1 { color: var(--rv-heading); }
+.saltar { position: absolute; left: -999px; top: 8px; z-index: 20; background: var(--rv-surface-inverse); color: var(--rv-text-inverse); padding: 12px 16px; border-radius: var(--rv-radius-capsule); }
+.saltar:focus { left: 16px; }
+.acciones { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+.tapa { background: var(--rv-abismo); padding: 24px var(--rv-margin-mobile) 48px; display: grid; gap: 24px; }
+.tapa > * { width: 100%; max-width: calc(var(--rv-container-max) - 64px); margin-inline: auto; }
+.tapa__logo img { margin-left: -14px; }
+.tapa .rv-lead { margin-top: 12px; color: var(--rv-bruma); }
+.tapa__pie { color: var(--rv-bruma); }
+.cuerpo { max-width: var(--rv-container-max); margin-inline: auto; padding: 32px var(--rv-margin-mobile) 64px; display: grid; gap: 48px; }
+.indice h2 { font-size: var(--rv-fs-h4); line-height: var(--rv-lh-h4); margin-bottom: 8px; }
+.indice ol { padding-left: 1.6em; }
+.indice a { display: block; padding-block: 6px; color: var(--rv-text); text-decoration: none; }
+.indice a:hover { text-decoration: underline; }
+main { display: grid; gap: 64px; min-width: 0; }
+section > * + *, .junto > div > * + * { margin-top: 16px; }
+section p, section li { max-width: var(--rv-measure); }
+section ul, section ol { padding-left: 1.4em; display: grid; gap: 8px; }
+section figure img { border-radius: var(--rv-radius-card); border: 1px solid var(--rv-border); }
+figcaption { margin-top: 8px; font-size: var(--rv-fs-small); line-height: var(--rv-lh-small); color: var(--rv-text-muted); }
+.junto { display: grid; gap: 24px; }
+.junto > * + * { margin-top: 0; }
+.junto figure { max-width: 360px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--rv-border); vertical-align: top; }
+td:first-child { white-space: nowrap; }
+.cierre { border-top: 1px solid var(--rv-border); padding: 32px var(--rv-margin-mobile); max-width: var(--rv-container-max); margin-inline: auto; }
+.cierre img { margin: 0 0 8px -10px; }
+@media (min-width: 1024px) {
+  .cuerpo { grid-template-columns: 240px minmax(0, 1fr); gap: 72px; padding: 56px var(--rv-margin-desktop) 88px; }
+  .indice { position: sticky; top: 24px; align-self: start; }
+  .junto { grid-template-columns: 1fr 340px; align-items: start; }
+}
+
+@page { size: A4; margin: 18mm 18mm 20mm; }
+@page :first { margin: 0; }
+@media print {
+  html { font-size: 11.5pt; }
+  .no-imprimir, .saltar, .cierre { display: none; }
+  .tapa { height: 297mm; padding: 24mm 22mm; grid-template-rows: auto 1fr auto; -webkit-print-color-adjust: exact; print-color-adjust: exact; break-after: page; }
+  .tapa > div { align-self: end; }
+  .cuerpo { display: block; padding: 0; max-width: none; }
+  .indice { break-after: page; }
+  .indice h2 { font-size: var(--rv-fs-h2); line-height: var(--rv-lh-h2); margin-bottom: 8mm; }
+  .indice a { padding-block: 2mm; }
+  main { display: block; }
+  section { break-inside: avoid; margin-bottom: 11mm; }
+  section figure img { max-height: 70mm; width: auto; }
+  .junto { grid-template-columns: 1fr 62mm; }
+}

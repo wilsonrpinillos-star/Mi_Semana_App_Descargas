@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Mi Semana · Tu semana, bajo control · Gratis para Mac</title>
+  <meta name="description" content="App gratuita de Ranvi Lab para planificar tu semana, avanzar con un foco a la vez y revisar cómo te fue. Sin cuentas: tus datos se quedan en tu Mac.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Mi Semana · Tu semana, bajo control · Gratis para Mac">
+  <meta property="og:description" content="App gratuita de Ranvi Lab para planificar tu semana, avanzar con un foco a la vez y revisar cómo te fue. Sin cuentas: tus datos se quedan en tu Mac.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preload" href="fuentes/sora-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/ranvi-lab.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <div class="portada" data-theme="dark">
+    <header class="cabecera">
+      <a class="cabecera__marca" href="./"><img src="img/marca/01_logotipo-horizontal_principal-sobre-oscuro.svg" alt="Ranvi Lab" width="154" height="44"><span>Mi Semana</span></a>
+      <nav aria-label="Secciones"><a href="#focus">Focus</a><a href="#semana">Tu semana</a><a href="#privacidad">Privacidad</a><a href="#manual">Manual</a><a href="#preguntas">Preguntas</a></nav>
+    </header>
+    <div class="portada__cuerpo" id="contenido">
+      <div class="portada__texto">
+        <h1>No es que te falten horas. Es que todo pide atención a la vez.</h1>
+        <p class="rv-lead">Mi Semana reúne tu agenda, tus tareas, tus metas y tus cuentas en un solo lugar, y te pregunta cada día qué es lo único que de verdad importa.</p>
+        <p class="acciones"><a class="rv-btn rv-btn--primary" data-descarga href="https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/releases/latest">Descargar para Mac</a><a class="rv-btn rv-btn--secondary" href="manual/">Ver el manual</a></p>
+        <p class="rv-small rv-muted">Gratis y sin cuentas · Versión <span data-version>1.2.2026</span> · Mac con chip Apple, macOS 12 o superior</p>
+      </div>
+      <figure class="ventana"><img src="img/app/inicio-oscuro.webp" width="1600" height="1000" alt="Pantalla de Inicio de Mi Semana en modo oscuro: el foco de hoy, qué atender, los retos y el plan del día."></figure>
+    </div>
+  </div>
+
+  <main>
+    <section class="tramo" id="focus">
+      <div class="rv-container dial">
+        <div class="dial__texto">
+          <h2>Un botón para hacer, sin buscar dónde</h2>
+          <p class="rv-lead">Pulsa «Focus» o la barra espaciadora y se abre el dial: ocho acciones alrededor y tu reloj de concentración en el centro. Pruébalo aquí.</p>
+          <ul class="dial__acciones" id="acciones" aria-live="polite">
+            <li class="activo"><h3>Foco: elige la única cosa que hoy importa</h3><p>Eliges una tarea como foco del día. Queda arriba en Inicio y el resto espera su turno.</p></li>
+            <li><h3>Tarea: anótala en el frente que toca</h3><p>Creas una tarea y, en el segundo anillo, eliges el frente: vida personal, trabajo o emprendimiento.</p></li>
+            <li><h3>Nota: captura la idea antes de que se vaya</h3><p>Escribes sin pensar dónde va. Más tarde la conviertes en tarea o en compromiso.</p></li>
+            <li><h3>Bloque: aparta el tiempo en tu agenda</h3><p>Reservas una franja del día para algo concreto, sin pasar por encima de tus límites.</p></li>
+            <li><h3>Gasto: registra lo que salió</h3><p>Anotas el monto y la categoría a mano. Mi Semana no se conecta con bancos.</p></li>
+            <li><h3>Ingreso: registra lo que entró</h3><p>El balance del mes se actualiza al momento, y solo se ve dentro de Finanzas.</p></li>
+            <li><h3>Ritual: un minuto para ordenar el día</h3><p>Revisas compromisos y eliges tu foco. Puedes saltarlo: nunca cuenta como fallo.</p></li>
+            <li><h3>Descanso: corto o largo, tú decides</h3><p>El reloj del centro pasa a descanso y te avisa con una campana corta cuando termina.</p></li>
+          </ul>
+        </div>
+        <svg class="dial__svg" id="dial" viewBox="0 0 400 400" role="group" aria-label="Focus Dial: ocho acciones">
+              <g class="marcas" aria-hidden="true"><line x1="200.0" y1="10.0" x2="200.0" y2="1.0"/><line x1="219.9" y1="11.0" x2="220.5" y2="5.1"/><line x1="239.5" y1="14.2" x2="240.8" y2="8.3"/><line x1="258.7" y1="19.3" x2="260.6" y2="13.6"/><line x1="277.3" y1="26.4" x2="279.7" y2="20.9"/><line x1="295.0" y1="35.5" x2="299.5" y2="27.7"/><line x1="311.7" y1="46.3" x2="315.2" y2="41.4"/><line x1="327.1" y1="58.8" x2="331.1" y2="54.3"/><line x1="341.2" y1="72.9" x2="345.7" y2="68.9"/><line x1="353.7" y1="88.3" x2="358.6" y2="84.8"/><line x1="364.5" y1="105.0" x2="372.3" y2="100.5"/><line x1="373.6" y1="122.7" x2="379.1" y2="120.3"/><line x1="380.7" y1="141.3" x2="386.4" y2="139.4"/><line x1="385.8" y1="160.5" x2="391.7" y2="159.2"/><line x1="389.0" y1="180.1" x2="394.9" y2="179.5"/><line x1="390.0" y1="200.0" x2="399.0" y2="200.0"/><line x1="389.0" y1="219.9" x2="394.9" y2="220.5"/><line x1="385.8" y1="239.5" x2="391.7" y2="240.8"/><line x1="380.7" y1="258.7" x2="386.4" y2="260.6"/><line x1="373.6" y1="277.3" x2="379.1" y2="279.7"/><line x1="364.5" y1="295.0" x2="372.3" y2="299.5"/><line x1="353.7" y1="311.7" x2="358.6" y2="315.2"/><line x1="341.2" y1="327.1" x2="345.7" y2="331.1"/><line x1="327.1" y1="341.2" x2="331.1" y2="345.7"/><line x1="311.7" y1="353.7" x2="315.2" y2="358.6"/><line x1="295.0" y1="364.5" x2="299.5" y2="372.3"/><line x1="277.3" y1="373.6" x2="279.7" y2="379.1"/><line x1="258.7" y1="380.7" x2="260.6" y2="386.4"/><line x1="239.5" y1="385.8" x2="240.8" y2="391.7"/><line x1="219.9" y1="389.0" x2="220.5" y2="394.9"/><line x1="200.0" y1="390.0" x2="200.0" y2="399.0"/><line x1="180.1" y1="389.0" x2="179.5" y2="394.9"/><line x1="160.5" y1="385.8" x2="159.2" y2="391.7"/><line x1="141.3" y1="380.7" x2="139.4" y2="386.4"/><line x1="122.7" y1="373.6" x2="120.3" y2="379.1"/><line x1="105.0" y1="364.5" x2="100.5" y2="372.3"/><line x1="88.3" y1="353.7" x2="84.8" y2="358.6"/><line x1="72.9" y1="341.2" x2="68.9" y2="345.7"/><line x1="58.8" y1="327.1" x2="54.3" y2="331.1"/><line x1="46.3" y1="311.7" x2="41.4" y2="315.2"/><line x1="35.5" y1="295.0" x2="27.7" y2="299.5"/><line x1="26.4" y1="277.3" x2="20.9" y2="279.7"/><line x1="19.3" y1="258.7" x2="13.6" y2="260.6"/><line x1="14.2" y1="239.5" x2="8.3" y2="240.8"/><line x1="11.0" y1="219.9" x2="5.1" y2="220.5"/><line x1="10.0" y1="200.0" x2="1.0" y2="200.0"/><line x1="11.0" y1="180.1" x2="5.1" y2="179.5"/><line x1="14.2" y1="160.5" x2="8.3" y2="159.2"/><line x1="19.3" y1="141.3" x2="13.6" y2="139.4"/><line x1="26.4" y1="122.7" x2="20.9" y2="120.3"/><line x1="35.5" y1="105.0" x2="27.7" y2="100.5"/><line x1="46.3" y1="88.3" x2="41.4" y2="84.8"/><line x1="58.8" y1="72.9" x2="54.3" y2="68.9"/><line x1="72.9" y1="58.8" x2="68.9" y2="54.3"/><line x1="88.3" y1="46.3" x2="84.8" y2="41.4"/><line x1="105.0" y1="35.5" x2="100.5" y2="27.7"/><line x1="122.7" y1="26.4" x2="120.3" y2="20.9"/><line x1="141.3" y1="19.3" x2="139.4" y2="13.6"/><line x1="160.5" y1="14.2" x2="159.2" y2="8.3"/><line x1="180.1" y1="11.0" x2="179.5" y2="5.1"/></g>
+              <g class="gajo activo" data-i="0" role="button" tabindex="0" aria-pressed="true" aria-label="Foco"><path d="M166.6,114.3 A92 92 0 0 1 233.4,114.3 L266.1,30.4 A182 182 0 0 0 133.9,30.4 Z"/><text x="200.0" y="67.0">Foco</text></g>
+              <g class="gajo" data-i="1" role="button" tabindex="0" aria-pressed="false" aria-label="Tarea"><path d="M237.0,115.8 A92 92 0 0 1 284.2,163.0 L366.7,126.8 A182 182 0 0 0 273.2,33.3 Z"/><text x="297.6" y="107.4">Tarea</text></g>
+              <g class="gajo" data-i="2" role="button" tabindex="0" aria-pressed="false" aria-label="Nota"><path d="M285.7,166.6 A92 92 0 0 1 285.7,233.4 L369.6,266.1 A182 182 0 0 0 369.6,133.9 Z"/><text x="338.0" y="205.0">Nota</text></g>
+              <g class="gajo" data-i="3" role="button" tabindex="0" aria-pressed="false" aria-label="Bloque"><path d="M284.2,237.0 A92 92 0 0 1 237.0,284.2 L273.2,366.7 A182 182 0 0 0 366.7,273.2 Z"/><text x="297.6" y="302.6">Bloque</text></g>
+              <g class="gajo" data-i="4" role="button" tabindex="0" aria-pressed="false" aria-label="Gasto"><path d="M233.4,285.7 A92 92 0 0 1 166.6,285.7 L133.9,369.6 A182 182 0 0 0 266.1,369.6 Z"/><text x="200.0" y="343.0">Gasto</text></g>
+              <g class="gajo" data-i="5" role="button" tabindex="0" aria-pressed="false" aria-label="Ingreso"><path d="M163.0,284.2 A92 92 0 0 1 115.8,237.0 L33.3,273.2 A182 182 0 0 0 126.8,366.7 Z"/><text x="102.4" y="302.6">Ingreso</text></g>
+              <g class="gajo" data-i="6" role="button" tabindex="0" aria-pressed="false" aria-label="Ritual"><path d="M114.3,233.4 A92 92 0 0 1 114.3,166.6 L30.4,133.9 A182 182 0 0 0 30.4,266.1 Z"/><text x="62.0" y="205.0">Ritual</text></g>
+              <g class="gajo" data-i="7" role="button" tabindex="0" aria-pressed="false" aria-label="Descanso"><path d="M115.8,163.0 A92 92 0 0 1 163.0,115.8 L126.8,33.3 A182 182 0 0 0 33.3,126.8 Z"/><text x="102.4" y="107.4">Descanso</text></g>
+              <circle class="centro" cx="200" cy="200" r="80"/><text class="reloj" x="200" y="204" aria-hidden="true">25:00</text><text class="reloj__pie" x="200" y="226" aria-hidden="true">Concentración</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="tramo tramo--suave" id="semana">
+      <div class="rv-container">
+        <h2>De lunes a domingo, en tres movimientos</h2>
+        <article class="paso">
+          <div><h3>Planifica con las horas que sí tienes</h3><p>Dices cuándo empieza y termina tu día y proteges lo que no se negocia: el almuerzo, el deporte, la familia. La agenda te muestra cuánto tiempo libre queda antes de comprometerte.</p></div>
+          <figure class="ventana"><img src="img/app/agenda.webp" width="1600" height="1000" alt="Agenda de la semana con bloques de trabajo, tiempo personal y almuerzos protegidos, y un resumen de disponibilidad." loading="lazy"></figure>
+        </article>
+        <article class="paso paso--inverso">
+          <div><h3>Avanza por frentes, no por montones</h3><p>Vida personal, trabajo y emprendimiento tienen cada uno su tablero, sus metas y sus hábitos. Si una tarea se aplaza una y otra vez, la app te ayuda a dividirla o replantearla.</p></div>
+          <figure class="ventana"><img src="img/app/tablero.webp" width="1600" height="1000" alt="Tablero de un frente con tareas por atender, en curso, en espera y completadas." loading="lazy"></figure>
+        </article>
+        <article class="paso">
+          <div><h3>Revisa cómo te fue, sin juicios</h3><p>Compara lo que planeaste, lo que hiciste y cómo lo viviste. La Rueda de la Vida te muestra qué áreas están fuertes y cuáles piden atención. Es tu percepción, no un diagnóstico.</p></div>
+          <figure class="ventana"><img src="img/app/rueda.webp" width="1600" height="1000" alt="Rueda de la Vida con puntajes por área y la comparación con la semana anterior." loading="lazy"></figure>
+        </article>
+        <dl class="ademas">
+          <div><dt>Notas</dt><dd>Apunta en segundos y convierte la nota en tarea o compromiso cuando esté clara.</dd></div>
+          <div><dt>Retos semanales</dt><dd>Uno personal y uno profesional para salir de la rutina. Sin puntos ni rachas.</dd></div>
+          <div><dt>Finanzas</dt><dd>Ingresos, gastos y presupuesto anotados a mano, sin conectar bancos.</dd></div>
+          <div><dt>Informes</dt><dd>Semana, quincena o mes en perspectiva, listos para exportar.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="tramo" id="privacidad">
+      <div class="rv-container privacidad">
+        <div><h2>Lo que anotas se queda en tu Mac</h2><p class="rv-lead">No hay servidor al que subir nada. Tus metas, notas y finanzas viven en una base de datos dentro de tu computador.</p></div>
+        <ul>
+          <li><strong>Sin cuenta ni contraseña.</strong> Abres la app y ya estás dentro.</li>
+          <li><strong>Funciona sin internet.</strong> Solo si lo permites, consulta si hay una versión nueva, y no envía ningún dato.</li>
+          <li><strong>Sin anuncios ni rastreadores.</strong> Tampoco en esta página.</li>
+          <li><strong>Tus datos se van contigo.</strong> Guarda una copia en un archivo, con contraseña si quieres, y restáurala en otro equipo.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="tramo tramo--suave" id="manual">
+      <div class="rv-container manual">
+        <a class="manual__tapa" href="manual/" data-theme="dark" tabindex="-1" aria-hidden="true"><img src="img/marca/01_logotipo-horizontal_principal-sobre-oscuro.svg" alt="" width="126" height="36"><span class="manual__titulo">Manual de uso</span><span class="rv-small">Mi Semana <span data-version>1.2.2026</span></span></a>
+        <div>
+          <h2>Un manual corto, para empezar hoy</h2>
+          <p class="rv-lead">Desde instalar la app hasta guardar una copia de tus datos, con capturas de cada sección y los atajos de teclado.</p>
+          <p class="acciones"><a class="rv-btn rv-btn--secondary" href="manual/">Leer en línea</a><a class="rv-btn rv-btn--tertiary" href="manual/Manual-Mi-Semana.pdf" download>Descargar en PDF</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tramo" id="descargar">
+      <div class="rv-container descarga">
+        <div class="descarga__caja">
+          <h2>Mi Semana para Mac</h2>
+          <p class="rv-muted">Para Mac con chip Apple (M1 o posterior) y macOS 12 o superior. Lo ves en el menú Apple, «Acerca de este Mac».</p>
+          <a class="rv-btn rv-btn--primary" data-descarga href="https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/releases/latest">Descargar el instalador</a>
+          <p class="rv-small rv-muted" id="detalle">Versión 1.2.2026 · archivo .dmg</p>
+        </div>
+        <div>
+          <h3>Cómo instalarla</h3>
+          <ol class="pasos">
+            <li>Abre el archivo <strong>.dmg</strong> y arrastra «Mi Semana» a <strong>Aplicaciones</strong>.</li>
+            <li>Ábrela. macOS avisará que no reconoce al desarrollador: cierra ese aviso.</li>
+            <li>Ve a <strong>Configuración del Sistema → Privacidad y seguridad</strong>, baja hasta «Mi Semana» y pulsa <strong>Abrir igualmente</strong>. Solo se hace una vez.</li>
+          </ol>
+          <p class="rv-small rv-muted">El aviso aparece porque la app es gratuita y no lleva la firma de pago de Apple. Descárgala solo desde esta página y, si quieres, comprueba que es la original:</p>
+          <details><summary>Comprobar la huella SHA-256</summary><p>En la app Terminal, escribe <code>shasum -a 256</code>, un espacio, arrastra el archivo y pulsa Enter. Debe dar:</p><p><code id="huella">Se publica junto a cada versión.</code></p></details>
+          <details><summary>Novedades de la versión <span data-version>1.2.2026</span></summary><ul id="novedades"><li>Focus Dial, reloj de concentración en el centro y cifras animadas.</li></ul></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="tramo tramo--suave" id="preguntas">
+      <div class="rv-container faq">
+        <h2>Antes de empezar</h2>
+        <div>
+          <details><summary>¿De verdad es gratis?</summary><p>Sí. No tiene planes de pago, anuncios ni período de prueba.</p></details>
+          <details><summary>¿Hay versión para Windows o para Mac con Intel?</summary><p>Por ahora el instalador publicado es solo para Mac con chip Apple. Cuando haya otros, aparecerán en esta página.</p></details>
+          <details><summary>¿Pierdo mis datos al actualizar?</summary><p>No. Los datos viven aparte de la aplicación y Mi Semana guarda una copia automática antes de actualizar su base. También puedes guardar la tuya desde Configuración.</p></details>
+          <details><summary>¿Cómo la desinstalo?</summary><p>Arrastra «Mi Semana» a la papelera. Tus datos quedan en tu carpeta de usuario hasta que los borres; el manual explica dónde están.</p></details>
+          <details><summary>Tengo un problema o una idea</summary><p>Dentro de la app, en «Ayuda y soporte», está el correo de Ranvi Lab. También puedes escribir en la <a href="https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/issues">página de soporte</a>; es pública, así que no incluyas datos personales.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="rv-container">
+      <div><picture><source media="(prefers-color-scheme: dark)" srcset="img/marca/01_logotipo-horizontal_principal-sobre-oscuro.svg"><img src="img/marca/02_logotipo-horizontal_principal-sobre-claro.svg" alt="Ranvi Lab" width="154" height="44"></picture><p class="rv-small rv-muted">Mi Semana es un desarrollo de Ranvi Lab.<br>© 2026 Ranvi Lab. Todos los derechos reservados.</p></div>
+      <nav aria-label="Enlaces del pie"><a href="manual/">Manual</a><a href="https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/releases">Versiones</a><a href="https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/issues">Soporte</a><a href="https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/blob/main/LICENSE">Licencia</a></nav>
+    </div>
+  </footer>
+  <script src="js/landing.js" defer></script>
+</body>
+</html>
