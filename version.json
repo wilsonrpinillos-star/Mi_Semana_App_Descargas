@@ -1,0 +1,20 @@
+{
+  "version": "1.2.2026",
+  "fecha": "2026-12-29",
+  "pagina": "https://wilsonrpinillos-star.github.io/Mi_Semana_App_Descargas/",
+  "notas": [
+    "Focus Dial: con el botón «Focus», la barra espaciadora o ⌘K (Ctrl+K en Windows) creas tareas, notas y bloques, registras gastos e ingresos o eliges tu foco.",
+    "El Pomodoro vive ahora en el centro del dial, con los descansos en el anillo.",
+    "Al acabarse el tiempo suena una campana corta y el aviso se destaca. El sonido se apaga en los ajustes del reloj.",
+    "Las cifras (montos, porcentajes, horas y conteos) cuentan desde cero hasta su valor.",
+    "Botones, páginas y diálogos responden con más movimiento. Si tu equipo pide reducir el movimiento, todo es instantáneo.",
+    "Ayuda y Configuración muestran quién hace la app y el correo de contacto; en las guías rápidas solo queda una abierta a la vez."
+  ],
+  "descargas": {
+    "mac_arm64": {
+      "url": "https://github.com/wilsonrpinillos-star/Mi_Semana_App_Descargas/releases/download/v1.2.2026/Mi-Semana-1.2.2026-mac-arm64.dmg",
+      "bytes": 53477128,
+      "sha256": "aed95a5c5f41a39c516a3ecc6c309034d7d07639645e19822650e51be25d6626"
+    }
+  }
+}
