@@ -19,6 +19,7 @@ HTML, CSS y JS sin dependencias ni recursos de terceros. GitHub Pages publica la
 |---|---|
 | `index.html`, `css/landing.css`, `js/landing.js` | La landing |
 | `manual/index.html`, `css/manual.css` | El manual; la misma página se imprime en A4 y da el PDF |
+| `licencia/index.html` | El texto de `LICENSE` como página del sitio: si cambia uno, se cambia el otro |
 | `css/ranvi-lab.css`, `fuentes/`, `img/marca/` | Marca Ranvi Lab (copia de `Marca/`, sin fuentes externas) |
 | `img/app/` | Capturas de la app con datos ficticios |
 | `version.json` | Lo leen la página y el aviso de versión nueva de la app. Lo escribe `scripts/publicar-release.sh` del repositorio del código: no editar a mano |
