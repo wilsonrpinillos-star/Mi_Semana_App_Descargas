@@ -33,7 +33,6 @@
       document.querySelectorAll('[data-descarga]').forEach(function (a) { a.href = d.url; });
       var peso = typeof d.bytes === 'number' ? ' · ' + Math.round(d.bytes / 1e6) + ' MB' : '';
       document.getElementById('detalle').textContent = 'Versión ' + m.version + ' · archivo .dmg' + peso;
-      if (/^[0-9a-f]{64}$/.test(d.sha256)) { document.getElementById('huella').textContent = d.sha256; }
     }
     if (Array.isArray(m.notas) && m.notas.length) {
       var ul = document.getElementById('novedades');
