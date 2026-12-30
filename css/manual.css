@@ -50,6 +50,9 @@ td:first-child { white-space: nowrap; }
   .junto { grid-template-columns: 1fr 340px; align-items: start; }
 }
 
+.cuerpo--texto { grid-template-columns: minmax(0, 1fr); }
+.cuerpo--texto ol { gap: 16px; }
+
 @page { size: A4; margin: 18mm 18mm 20mm; }
 @page :first { margin: 0; }
 @media print {
